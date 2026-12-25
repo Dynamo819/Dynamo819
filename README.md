@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey folks, I'm Dynamo819 💻
 
-<!--
-**Dynamo819/Dynamo819** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher. Curiosity-driven developer.
 
-Here are some ideas to get you started:
+> Hey folks. CS student, Go & PostgreSQL enjoyer. Loves comics. Finnish & Hindi speaker. 🎧 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Python & SQL` · `TypeScript & React` · `Rust & WebAssembly` · `C & Linux` · `Go & PostgreSQL` · `Lua` · `TypeScript, React & Node.js`
+
+### Currently
+
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Lua and Haskell
+- 🧪 Exploring web performance
+
+### Off the clock
+
+- ⚡ I once fixed a bug by deleting code.
+
+### Off-screen
+
+- Loves photography and gardening
+- Collecting hobbies faster than time
+
+### Curious about
+
+- side projects
+- web performance
+
+_Always happy to talk shop._
